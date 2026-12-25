@@ -3,7 +3,7 @@
 Ogg Vorbis（`.ogg`）のサウンドを再生・書き出す Windows 用の DLL です。C の関数（`extern "C"`）で呼び出せるので、C / C++ のほか、DLL を読み込める言語から使えます。
 ALC Software Laboratory（ALCSoftLab）が無料で配布しています。
 
-- 今の版: **1.4.0.0**（2026-12-20）
+- 今の版: **1.5.0.0**（2026-12-26）
 - ダウンロード: このリポジトリの [Releases](../../releases)
 - 変更の履歴: [CHANGELOG.md](CHANGELOG.md)
 - サイト: https://alcsoftlab.com/tools/mruvorbis
@@ -82,7 +82,7 @@ Copyright (C) ALC Software Laboratory. All Rights Reserved.
 
 | どこから | ファイル |
 |---|---|
-| このリポジトリの [Releases](../../releases)（v1.4.0.0） | `mruvorbis_1_4_0_0_GitHub.zip`（526,720 バイト。SHA-256 `814713c5a0718d2f36eeb0780bc7088453b1846219be283eb02d5819c900c0c7`） |
+| このリポジトリの [Releases](../../releases)（v1.5.0.0） | `mruvorbis_1_5_0_0_GitHub.zip`（526,826 バイト。SHA-256 `32cfd3b9d686276746d11cbfc7c05a1ab3e8e49f2a3d771461cb7d7113c5cb8f`） |
 | サイト（見本のサウンドあり） | https://alcsoftlab.com/tools/mruvorbis |
 
 同じ所にある `.sha256.txt` で、ファイルが壊れていないかを確かめられます（PowerShell の `Get-FileHash <zip> -Algorithm SHA256`）。
